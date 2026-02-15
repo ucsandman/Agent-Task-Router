@@ -1,0 +1,21 @@
+{
+  "name": "@agent-router/core",
+  "version": "0.1.0",
+  "description": "Production routing layer for AI agent fleets. Framework-agnostic task dispatch with capability matching, load balancing, and escalation.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "agent-router": "bin/router.js"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/",
+    "cli": "node bin/router.js"
+  },
+  "keywords": ["ai-agents", "task-routing", "orchestration", "multi-agent", "dispatch"],
+  "license": "MIT",
+  "dependencies": {
+    "sql.js": "^1.11.0"
+  }
+}
